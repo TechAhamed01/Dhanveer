@@ -1,0 +1,28 @@
+<svg width="400" height="400" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <pattern id="pattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <circle cx="20" cy="20" r="1.5" fill="rgba(59, 130, 246, 0.1)"/>
+    </pattern>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="400" rx="200" fill="#111111"/>
+  <rect width="400" height="400" rx="200" fill="url(#pattern)"/>
+  
+  <!-- Gradient Border -->
+  <rect width="396" height="396" x="2" y="2" rx="198" fill="none" stroke="url(#grad)" stroke-width="2"/>
+  
+  <!-- Initials -->
+  <text x="200" y="225" text-anchor="middle" dominant-baseline="middle" fill="url(#grad)" font-family="'Inter', -apple-system, sans-serif" font-size="90" font-weight="700" letter-spacing="4">DA</text>
+  
+  <!-- Decorative dots -->
+  <circle cx="120" cy="120" r="3" fill="#3B82F6" opacity="0.5"/>
+  <circle cx="280" cy="120" r="3" fill="#8B5CF6" opacity="0.5"/>
+  <circle cx="120" cy="280" r="3" fill="#06B6D4" opacity="0.5"/>
+  <circle cx="280" cy="280" r="3" fill="#3B82F6" opacity="0.5"/>
+</svg>
